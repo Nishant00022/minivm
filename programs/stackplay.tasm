@@ -1,0 +1,18 @@
+; a^2 + b^2
+; a = 12, b = 35
+; each input is pushed exactly once
+
+PUSH 12
+DUP
+MUL
+STORE 0     ; slot 0 = 12^2
+
+PUSH 35
+DUP
+MUL
+
+LOAD 0
+ADD
+
+PRINT
+HALT

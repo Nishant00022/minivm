@@ -1,0 +1,4 @@
+; program does not end with HALT
+
+PUSH 1
+PRINT

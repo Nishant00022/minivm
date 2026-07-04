@@ -1,0 +1,5 @@
+; stack underflow test
+; POP tries to remove value from empty stack
+
+POP
+HALT
